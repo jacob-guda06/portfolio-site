@@ -1,7 +1,16 @@
+:root {
+    --bg: #fcf1de;
+    --card-bg: #fffaf2;
+    --text-dark: #5a3e1b;
+    --text-muted: #8a7560;
+    --accent: #c0662b;
+    --border: #e2c9a0;
+}
+
 header {
     text-align: center;
     padding: 2rem;
-    border-bottom: 2px solid #e2c9a0;
+    border-bottom: 2px solid var(--border);
 }
 
 nav {
@@ -12,13 +21,13 @@ nav {
 }
 
 nav a {
-    color: #5a3e1b;
+    color: var(--text-dark);
     text-decoration: none;
     font-weight: 600;
 }
 
 nav a:hover {
-    color: #c0662b;
+    color: var(--accent);
 }
 
 section {
@@ -31,14 +40,14 @@ h1 {
 }
 
 h2 {
-    color:#5a3e1b;
-    border-left: 4px solid #c0662b;
+    color: var(--text-dark);
+    border-left: 4px solid var(--accent);
     padding-left: 0.75rem;
 }
 
 .project-card {
-    background: #fffaf2;
-    border: 1px solid #e2c9a0;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
     border-radius: 8px;
     padding: 1rem 1.25rem;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
@@ -50,7 +59,7 @@ h2 {
 }
 
 body {
-    background: #fcf1de;
+    background: var(--bg);
     font-family: system-ui, sans-serif;
     line-height: 1.6;
     max-width: 65ch;
@@ -59,14 +68,14 @@ body {
 }
 
 a {
-    color: #c0662b;
+    color: var(--accent);
 }
 
 footer {
     text-align: center;
     font-size: 0.9rem;
-    color: #8a7560;
-    border-top: 2px solid #e2c9a0;
+    color: var(--text-muted);
+    border-top: 2px solid var(--border);
     padding-top: 1rem;
     margin-top: 3rem;
 }
