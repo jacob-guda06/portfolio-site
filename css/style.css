@@ -1,1 +1,59 @@
-body {background: #fcf1de; }
+header {
+    text-align: center;
+    padding: 2rem;
+    border-bottom: 2px solid #e2c9a0;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+nav a {
+    color: #5a3e1b;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #c0662b;
+}
+
+section {
+    margin: 3rem 0;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.25rem;
+}
+
+h2 {
+    color:#5a3e1b;
+    border-left: 4px solid #c0662b;
+    padding-left: 0.75rem;
+}
+
+.project-card {
+    background: #fffaf2;
+    border: 1px solid #e2c9a0;
+    border-radius: 8px;
+    padding: 1rem 1.25rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s;
+}
+
+.project-card:hover {
+    transform: translate(-3px);
+}
+
+body {
+    background: #fcf1de;
+    font-family: 'system-ui, sans-serif';
+    line-height: 1.6;
+    max-width: 65ch;
+    margin: 0 auto;
+    padding: 1rem;
+}
